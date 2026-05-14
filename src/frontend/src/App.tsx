@@ -39,7 +39,7 @@ function useInView(threshold = 0.15) {
 }
 
 const WA_LINK =
-  "https://wa.me/919080583518?text=Hi%2C%20I%20am%20interested%20in%20Green%20Thumb%20Academy.%20Please%20share%20details.";
+  "https://wa.me/919962226200?text=Hi%2C%20I%20am%20interested%20in%20RMPA%20ACADEMY.%20Please%20share%20details.";
 
 // ─── Navbar ───────────────────────────────────────────────────────────────────
 function Navbar() {
@@ -67,8 +67,8 @@ function Navbar() {
             <GraduationCap className="w-5 h-5 text-primary" />
           </div>
           <div className="leading-tight">
-            <span className="font-poppins font-700 text-sm sm:text-base font-bold tracking-tight text-foreground">
-              GREEN THUMB ACADEMY
+            <span className="font-inter font-bold text-sm sm:text-base tracking-wide text-foreground">
+              RMPA ACADEMY
             </span>
             <span className="hidden sm:block text-xs text-muted-foreground">
               Chennai
@@ -80,7 +80,7 @@ function Navbar() {
         <div className="hidden md:flex items-center gap-6">
           {[
             ["hero", "Home"],
-            ["programs", "Programs"],
+            ["programs", "Subjects"],
             ["gallery", "Gallery"],
             ["contact", "Contact"],
           ].map(([id, label]) => (
@@ -99,12 +99,12 @@ function Navbar() {
         {/* Desktop CTAs */}
         <div className="hidden md:flex items-center gap-3">
           <a
-            href="tel:09080583518"
+            href="tel:09962226200"
             data-ocid="navbar.call_button"
             className="flex items-center gap-1.5 text-sm font-medium px-3 py-1.5 rounded-lg transition-smooth text-primary border border-primary/30 hover:bg-primary/5"
           >
             <Phone className="w-3.5 h-3.5" />
-            090805 83518
+            099622 26200
           </a>
           <a
             href={WA_LINK}
@@ -135,7 +135,7 @@ function Navbar() {
         <div className="md:hidden bg-white/98 backdrop-blur-md border-t border-border px-4 py-4 flex flex-col gap-3 shadow-elevated">
           {[
             ["hero", "Home"],
-            ["programs", "Programs"],
+            ["programs", "Subjects"],
             ["gallery", "Gallery"],
             ["contact", "Contact"],
           ].map(([id, label]) => (
@@ -149,11 +149,11 @@ function Navbar() {
             </button>
           ))}
           <a
-            href="tel:09080583518"
+            href="tel:09962226200"
             className="flex items-center gap-2 text-sm font-medium text-primary py-2"
           >
             <Phone className="w-4 h-4" />
-            090805 83518
+            099622 26200
           </a>
           <a
             href={WA_LINK}
@@ -218,7 +218,6 @@ function Hero() {
           className="text-white/80 text-lg sm:text-xl font-inter mb-6 max-w-xl"
         >
           Strong fundamentals. Better results. Confident students.<br />
-          Special focus on Phonics & Hindi learning.
         </p>
 
         {/* Announcement Badge */}
@@ -245,7 +244,7 @@ function Hero() {
             Chat on WhatsApp
           </a>
           <a
-            href="tel:09080583518"
+            href="tel:09962226200"
             data-ocid="hero.call_button"
             className="flex items-center justify-center gap-2 border-2 border-white/60 text-white hover:bg-white/10 font-semibold font-poppins text-base px-7 py-3.5 rounded-xl transition-smooth"
           >
@@ -387,87 +386,31 @@ const programs = [
     imageAlt: "Tuition",
   },
   {
-    icon: FlaskConical,
-    title: <>Hindi <span className="ml-2 inline-flex items-center px-1.5 py-0.5 rounded text-[10px] font-bold bg-accent text-accent-foreground uppercase">Popular</span></>,
-    desc: "Language program focusing on speaking, reading, and writing.",
+    icon: BookOpen,
+    title: <>English</>,
+    desc: "Master grammar, reading comprehension, and writing skills for school and competitive exams.",
     tag: "Language",
     image:
-      "https://images.unsplash.com/photo-1657302155485-790b74d0b5d1?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-    imageAlt: "Hindi",
-
+      "https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?w=600&q=80",
+    imageAlt: "English",
   },
   {
-    icon: Target,
-    title: <>Karate<span className="ml-2 inline-flex items-center px-1.5 py-0.5 rounded text-[10px] font-bold bg-accent text-accent-foreground uppercase">Popular</span></>,
-    desc: "Physical fitness, self defense and discipline.",
-    tag: "Sports",
+    icon: Calculator,
+    title: <>Mathematics</>,
+    desc: "Build a strong foundation in numbers, geometry, and algebra to solve complex problems with ease.",
+    tag: "Core Subject",
     image:
-      "https://images.unsplash.com/photo-1555597673-b21d5c935865?w=600&q=80",
-    imageAlt: "Karate",
+      "https://images.unsplash.com/photo-1509228468518-180dd4864904?w=600&q=80",
+    imageAlt: "Mathematics",
   },
   {
     icon: FlaskConical,
-    title: <>Phonics <span className="ml-2 inline-flex items-center px-1.5 py-0.5 rounded text-[10px] font-bold bg-accent text-accent-foreground uppercase">Popular</span></>,
-    desc: "Reading, writing, and spelling foundations.",
-    tag: "Language",
+    title: <>Science</>,
+    desc: "Explore Physics, Chemistry, and Biology with practical examples and deep concept understanding.",
+    tag: "Core Subject",
     image:
-      "https://images.unsplash.com/photo-1512820790803-83ca734da794?w=600&q=80",
-    imageAlt: "Phonics",
-  },
-  {
-    icon: Target,
-    title: <>Abacus</>,
-    desc: "A proven method to enhance brain development, concentration, and mental arithmetic skills for young learners.",
-    tag: "Mental Arithmetic",
-    image:
-      "https://images.unsplash.com/photo-1518133910546-b6c2fb7d79e3?w=600&q=80",
-    imageAlt: "Abacus",
-  },
-  {
-    icon: Star,
-    title: <>Vedic Maths</>,
-    desc: "Learn ancient techniques for ultra-fast calculations.",
-    tag: "Speed Maths",
-    image:
-      "https://images.unsplash.com/photo-1596495578065-6e0763fa1178?w=600&q=80",
-    imageAlt: "Vedic Maths",
-  },
-  {
-    icon: Star,
-    title: <>Yoga</>,
-    desc: "Physical and mental focus for a balanced lifestyle.",
-    tag: "Wellness",
-    image:
-      "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=600&q=80",
-    imageAlt: "Yoga",
-  },
-
-  {
-    icon: Star,
-    title: <>Drawing</>,
-    desc: "Creative expression and artistic foundations.",
-    tag: "Arts",
-    image:
-      "https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=600&q=80",
-    imageAlt: "Drawing",
-  },
-  {
-    icon: Star,
-    title: <>Keyboard</>,
-    desc: "Musical foundation and keyboard playing skills.",
-    tag: "Music",
-    image:
-      "https://images.unsplash.com/photo-1552422535-c45813c61732?w=600&q=80",
-    imageAlt: "Keyboard",
-  },
-  {
-    icon: Star,
-    title: <>Guitar</>,
-    desc: "Acoustic guitar lessons for all ages.",
-    tag: "Music",
-    image:
-      "https://images.unsplash.com/photo-1510915361894-db8b60106cb1?w=600&q=80",
-    imageAlt: "Guitar",
+      "https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=600&q=80",
+    imageAlt: "Science",
   },
   {
     icon: BookOpen,
@@ -477,6 +420,15 @@ const programs = [
     image:
       "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=600&q=80",
     imageAlt: "Accounts",
+  },
+  {
+    icon: FlaskConical,
+    title: <>Hindi <span className="ml-2 inline-flex items-center px-1.5 py-0.5 rounded text-[10px] font-bold bg-accent text-accent-foreground uppercase">Popular</span></>,
+    desc: "Language program focusing on speaking, reading, and writing.",
+    tag: "Language",
+    image:
+      "https://images.unsplash.com/photo-1657302155485-790b74d0b5d1?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    imageAlt: "Hindi",
   },
 ];
 
@@ -494,7 +446,7 @@ function Programs() {
       >
         <div className="w-8 h-1 bg-accent rounded-full mx-auto mb-4" />
         <h2 className="text-3xl sm:text-4xl font-poppins font-bold text-foreground">
-          Our Programs
+          Our Subjects
         </h2>
       </div>
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-7xl mx-auto">
@@ -561,12 +513,12 @@ const galleryImages = [
     span: "",
   },
   {
-    src: "gallery/image5.jpeg",
-    alt: "Student doing mental arithmetic using an abacus",
+    src: "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=600&q=80",
+    alt: "Student collaborating and doing assignments",
     span: "",
   },
   {
-    src: "gallery/image1.png",
+    src: "gallery/image1.jpeg",
     alt: "Modern learning space",
     span: "row-span-2",
   },
@@ -576,8 +528,8 @@ const galleryImages = [
     span: "",
   },
   {
-    src: "gallery/image6.png",
-    alt: "Students at work",
+    src: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=600&q=80",
+    alt: "Students at work with modern tools",
     span: "",
   },
 ];
@@ -716,21 +668,21 @@ function Differentiators() {
 const testimonials = [
   {
     quote:
-      "It is the best tuition because it has not only improved my studies but also built my confidence.",
-    reviewer: "Abhinav Kaimal",
-    initial: "A",
+      "It is the best tuition centre in T.V.K Nagar",
+    reviewer: "Parent",
+    initial: "P",
   },
   {
     quote:
-      "Your teaching style is not only effective but also incredibly nurturing, making learning enjoyable.",
-    reviewer: "subha shiny",
+      "This is the best tuition centre in TVK Nagar",
+    reviewer: "Student",
     initial: "S",
   },
   {
     quote:
-      "Best Teaching and Excellent yoga Class and other Classes Super 👌👍✨",
-    reviewer: "Rekha Magesh",
-    initial: "R",
+      "One of the best... Worth it",
+    reviewer: "Parent",
+    initial: "P",
   },
 ];
 
@@ -873,11 +825,11 @@ function Contact() {
                     Address
                   </p>
                   <p className="text-foreground font-inter text-sm leading-relaxed">
-                    5, Devaraj Nagar 2nd St,
+                    2/12, Anbhazhgan Nagar 2nd Street,
                     <br />
-                    Sai Balaji Nagar, Pallikaranai,
+                    Main Road, Next to Camry Laundry,
                     <br />
-                    Chennai, Tamil Nadu 600100
+                    Kennedy Square, Chennai, Tamil Nadu 600011
                   </p>
                 </div>
               </li>
@@ -890,11 +842,11 @@ function Contact() {
                     Phone
                   </p>
                   <a
-                    href="tel:09080583518"
+                    href="tel:09962226200"
                     data-ocid="contact.call_button"
                     className="text-primary font-inter font-semibold text-sm hover:underline"
                   >
-                    090805 83518
+                    099622 26200
                   </a>
                 </div>
               </li>
@@ -914,7 +866,7 @@ function Contact() {
             </ul>
             <div className="mt-8 flex flex-col sm:flex-row gap-3">
               <a
-                href="tel:09080583518"
+                href="tel:09962226200"
                 data-ocid="contact.call_cta_button"
                 className="flex items-center justify-center gap-2 border border-primary text-primary font-poppins font-semibold text-sm px-5 py-2.5 rounded-xl hover:bg-primary/5 transition-smooth"
               >
@@ -940,8 +892,8 @@ function Contact() {
             style={{ height: "360px" }}
           >
             <iframe
-              title="Green Thumb Academy Location"
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d971.8!2d80.2437!3d12.9165!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sPallikaranai%2C+Chennai!5e0!3m2!1sen!2sin!4v1234567890"
+              title="RMPA ACADEMY Location"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3886.291771960205!2d80.2312217148231!3d13.08059089078434!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a52667362a4b865%3A0x6e7e79391b10a9cb!2sChennai%2C%20Tamil%20Nadu!5e0!3m2!1sen!2sin!4v1650000000000!5m2!1sen!2sin"
               width="100%"
               height="100%"
               style={{ border: 0 }}
@@ -965,16 +917,16 @@ function Footer() {
         <div className="flex items-center justify-center gap-2 mb-3">
           <GraduationCap className="w-5 h-5 text-white/70" />
           <span className="text-white font-poppins font-semibold text-base">
-            Green Thumb Academy
+            RMPA ACADEMY
           </span>
         </div>
         <p className="text-white/60 font-inter text-xs mb-2">
-          5, Devaraj Nagar 2nd St, Sai Balaji Nagar, Pallikaranai, Chennai, Tamil Nadu 600100
+          2/12, Anbhazhgan Nagar 2nd Street, Main Road, Next to Camry Laundry, Kennedy Square, Chennai, Tamil Nadu 600011
         </p>
-        <p className="text-white/60 font-inter text-xs mb-5">090805 83518</p>
+        <p className="text-white/60 font-inter text-xs mb-5">099622 26200</p>
         <div className="border-t border-white/10 pt-5">
           <p className="text-white/40 font-inter text-xs">
-            © {year} Green Thumb Academy. All rights reserved.
+            © {year} RMPA ACADEMY. All rights reserved.
           </p>
         </div>
       </div>
