@@ -66,11 +66,16 @@ function Navbar() {
           <div className="p-1.5 rounded-lg transition-smooth bg-primary/10">
             <GraduationCap className="w-5 h-5 text-primary" />
           </div>
-          <div className="leading-tight">
-            <span className="font-inter font-bold text-sm sm:text-base tracking-wide text-foreground">
-              RMPA ACADEMY
-            </span>
-            <span className="hidden sm:block text-xs text-muted-foreground">
+          <div className="flex flex-col justify-center">
+            <div className="flex items-baseline gap-1">
+              <span className="font-poppins font-black text-lg sm:text-xl tracking-tighter bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent drop-shadow-sm">
+                RMPA
+              </span>
+              <span className="font-inter font-semibold text-sm sm:text-base tracking-widest text-foreground">
+                ACADEMY
+              </span>
+            </div>
+            <span className="hidden sm:block text-[10px] uppercase tracking-[0.15em] text-muted-foreground mt-0.5 font-medium">
               Chennai
             </span>
           </div>
@@ -916,9 +921,14 @@ function Footer() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
         <div className="flex items-center justify-center gap-2 mb-3">
           <GraduationCap className="w-5 h-5 text-white/70" />
-          <span className="text-white font-poppins font-semibold text-base">
-            RMPA ACADEMY
-          </span>
+          <div className="flex items-baseline gap-1">
+            <span className="font-poppins font-black text-base sm:text-lg tracking-tighter text-white">
+              RMPA
+            </span>
+            <span className="font-inter font-semibold text-xs sm:text-sm tracking-widest text-white/90">
+              ACADEMY
+            </span>
+          </div>
         </div>
         <p className="text-white/60 font-inter text-xs mb-2">
           2/12, Anbhazhgan Nagar 2nd Street, Main Road, Next to Camry Laundry, Kennedy Square, Chennai, Tamil Nadu 600011
